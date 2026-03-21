@@ -19,7 +19,7 @@ I build production-grade applications using Java, Spring Boot, and React, with a
 ## 🧠 AI Agile Board (NEW)
 
 🔗 Repository:  
-https://github.com/tarun56785/ai-agile-board  
+https://github.com/tarun56785/Agile-AI-Board
 
 ### 📌 Overview
 A modern AI-powered Agile task management platform that enhances traditional boards with intelligent task generation, workflow automation, and real-time collaboration.
