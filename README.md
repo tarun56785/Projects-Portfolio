@@ -5,7 +5,7 @@ I build production-grade applications using Java, Spring Boot, and React, with a
 ---
 
 # 📌 Projects Index
-- AI Agile Board → https://github.com/tarun56785/ai-agile-board
+- AI Agile Board → https://github.com/tarun56785/Agile-AI-Board
 - AI Travel Agent → https://github.com/tarun56785/ai-travel-agent
 - Car Collision Center → https://github.com/tarun56785/Car-Collision-Center
 - AI Claim Autopilot → https://github.com/tarun56785/ai-claim-autopilot
