@@ -1,75 +1,156 @@
 # 👋 Hi, I'm Tarun Rao
 
-I build production-grade applications using Java, Spring Boot, and React, with a strong focus on cloud-native architecture, security, and real-world integrations (APIs, messaging, databases).
+I build production-grade applications using Java, Spring Boot, and React, with a strong focus on microservices, AI-integrated systems, and real-world API integrations.
 
 ---
 
-# 📌 Portfolio Projects
-
-## 1) Autonomous Global Event & Travel Concierge
-Repository: https://github.com/tarun56785/ai-travel-agent
-
-### What it is
-An enterprise-grade, event-driven AI travel concierge built with Spring Boot and React, designed around an AI Agent architecture with secure authentication, streaming responses, and autonomous tool-calling to live external APIs.
-
-### Key capabilities
-- Secure login using Keycloak (OAuth2 Authorization Code flow) and JWT-based access
-- Real-time streaming responses to the UI using Server-Sent Events (SSE)
-- AI agent memory pattern using Spring AI (chat memory advisor concept)
-- Live integrations to external APIs for real-world travel data
-- Async fulfillment using Kafka and persistence to PostgreSQL
-- GraphQL used for “Saved Itineraries” to avoid over-fetching
-
-### Tech stack
-- Frontend: React, Vite, Material UI (Glassmorphism), React-Leaflet, Zustand
-- Backend: Java 21, Spring Boot 3, Spring AI, Spring Security, Spring Data JPA, GraphQL
-- Infrastructure: Docker Compose, PostgreSQL, Apache Kafka, Keycloak
-- External APIs: Google Vertex AI, OpenWeatherMap, Amadeus Flight Search
+# 📌 Projects Index
+- AI Agile Board → https://github.com/tarun56785/ai-agile-board
+- AI Travel Agent → https://github.com/tarun56785/ai-travel-agent
+- Car Collision Center → https://github.com/tarun56785/Car-Collision-Center
+- AI Claim Autopilot → https://github.com/tarun56785/ai-claim-autopilot
 
 ---
 
-## 2) Car Collision Center – Enterprise Architecture
-Repository: https://github.com/tarun56785/Car-Collision-Center
-
-### What it is
-A highly available, enterprise-style SaaS platform to manage the end-to-end lifecycle of vehicle repairs, modeled around workflow/state transitions and built as a microservices ecosystem with a React frontend.
-
-### Key capabilities
-- Microservices backbone with Config Server, Eureka service discovery, and API Gateway
-- Auth service issues JWTs and uses BCrypt for secure credential handling
-- Repair domain service modeled with audit history and optimized JPA access patterns
-- Event-driven communication using Kafka
-- Resilience patterns using circuit breakers (Resilience4j) for inter-service calls
-- Observability using Micrometer tracing + Zipkin
-
-### Tech stack
-- Backend: Java 17/21, Spring Boot, Spring Cloud (Gateway/Config/Eureka/OpenFeign), Spring Security (JWT), Spring Data JPA/Hibernate, Spring Kafka, Resilience4j, Micrometer Tracing
-- Frontend: React 18, Vite, Material UI, Axios, React Router
-- Infra: Docker/Docker Compose, MySQL, Redis, Kafka, Zipkin
+# 🔥 Featured Projects
 
 ---
 
-## 3) AI Incident-to-Claim Autopilot
-Repository: https://github.com/tarun56785/ai-claim-autopilot
+## 🧠 AI Agile Board (NEW)
 
-### What it is
-A production-grade microservices platform that converts unstructured insurance incident reports into a structured claim packet. It uses local LLMs for extraction, Kafka for fault-tolerant messaging, and real-time review via GraphQL subscriptions.
+🔗 Repository:  
+https://github.com/tarun56785/ai-agile-board  
 
-### Key capabilities
-- Ingestion pipeline: intake service writes to PostgreSQL and emits Kafka events
-- AI triage service extracts structured JSON using Spring AI + Ollama, with retries + DLQ
-- Human-in-the-loop review service uses GraphQL + WebSockets/subscriptions for real-time updates
-- Fulfillment service generates a claim dossier PDF and emails it (MailHog for local testing)
+### 📌 Overview
+A modern AI-powered Agile task management platform that enhances traditional boards with intelligent task generation, workflow automation, and real-time collaboration.
 
-### Tech stack
-- Backend: Java 21, Spring Boot
-- AI Integration: Spring AI, Ollama (local LLM)
-- Messaging: Apache Kafka (KRaft mode)
-- Database: PostgreSQL (Spring Data JPA)
-- Gateway/Security: Spring Cloud Gateway + Keycloak (OAuth2/OIDC)
-- APIs: REST + GraphQL (Subscriptions/WebSockets)
-- Docs/Email: iText (PDF generation), Spring Mail, MailHog
-- Infra: Docker & Docker Compose
+### 🧠 Problem Solved
+Traditional Agile boards require manual effort for task creation and planning. This system introduces AI-driven assistance to automate task breakdown, prioritization, and workflow optimization.
+
+### ⚙️ Tech Stack
+- Java 21
+- Spring Boot
+- React (Material UI)
+- REST APIs
+- AI Integration (LLM-based task generation)
+- PostgreSQL / MySQL
+- LangChain, LangGraph
+
+### 🚀 Key Features
+- AI-assisted task creation and breakdown
+- Dynamic Agile board (Kanban-style workflow)
+- Real-time updates and structured task tracking
+- Clean frontend-backend integration
+- Scalable backend design for future microservices expansion
+
+### 🏗 Architecture Focus
+- Modular service-layer architecture
+- API-driven frontend integration
+- Extensible AI integration layer
+
+---
+
+## 🧳 AI Travel Guide Chatbot
+
+🔗 Repository:  
+https://github.com/tarun56785/ai-travel-agent  
+
+### 📌 Overview
+An event-driven AI travel concierge that generates personalized travel itineraries using intelligent workflows and external API integrations.
+
+### 🧠 Problem Solved
+Planning travel involves multiple steps and sources. This application automates itinerary generation using AI and real-time travel/weather APIs.
+
+### ⚙️ Tech Stack
+- Java 21
+- Spring Boot
+- Spring AI
+- React
+- PostgreSQL
+- Kafka
+- Keycloak (OAuth2)
+- External APIs: Amadeus, OpenWeather
+
+### 🚀 Key Features
+- AI-powered itinerary generation
+- Real-time travel and weather data integration
+- Secure authentication with OAuth2/JWT
+- Streaming responses using SSE
+- Event-driven architecture using Kafka
+
+### 🏗 Architecture Focus
+- AI agent workflow orchestration
+- Event-driven microservices design
+- Secure API architecture
+
+---
+
+## 🚗 Texas Collision Center
+
+🔗 Repository:  
+https://github.com/tarun56785/Car-Collision-Center  
+
+### 📌 Overview
+A full-stack enterprise application designed to manage vehicle repair workflows, customers, and service operations.
+
+### 🧠 Problem Solved
+Manual repair tracking systems lack visibility and scalability. This system digitizes and structures the entire repair lifecycle.
+
+### ⚙️ Tech Stack
+- Java
+- Spring Boot
+- Spring Cloud (Gateway, Eureka, Config)
+- React
+- MySQL
+- Kafka
+- Redis
+
+### 🚀 Key Features
+- Microservices-based architecture
+- Service discovery and API Gateway
+- Secure authentication using JWT
+- Event-driven communication with Kafka
+- Resilient service communication
+
+### 🏗 Architecture Focus
+- Microservices ecosystem
+- Resilience patterns (Circuit Breaker)
+- Observability and tracing
+
+---
+
+## 🤖 AI Claim Autopilot
+
+🔗 Repository:  
+https://github.com/tarun56785/ai-claim-autopilot  
+
+### 📌 Overview
+A microservices-based AI platform that transforms unstructured insurance incident data into structured claim processing workflows.
+
+### 🧠 Problem Solved
+Insurance claim processing is manual and inefficient. This system automates claim intake, analysis, and processing using AI.
+
+### ⚙️ Tech Stack
+- Java 21
+- Spring Boot
+- Spring AI
+- Kafka
+- PostgreSQL
+- Keycloak
+- GraphQL
+- Docker
+
+### 🚀 Key Features
+- AI-based claim data extraction
+- Kafka-driven event pipeline
+- Real-time updates using GraphQL subscriptions
+- Automated claim document generation
+- Secure API Gateway with OAuth2
+
+### 🏗 Architecture Focus
+- Event-driven processing pipeline
+- AI-powered service orchestration
+- Scalable microservices architecture
 
 ---
 
@@ -77,12 +158,19 @@ A production-grade microservices platform that converts unstructured insurance i
 
 - Java 17/21, Spring Boot, Spring Security, Spring Cloud
 - Microservices, Kafka, Redis, PostgreSQL/MySQL
-- React, Vite, Material UI
-- OAuth2/OIDC with Keycloak, JWT security
-- GraphQL, SSE streaming, observability (Micrometer/Zipkin)
+- React, Material UI
+- OAuth2/OIDC with Keycloak, JWT
+- GraphQL, SSE, Event-driven systems
 - External API integrations (Amadeus, OpenWeather)
+- AI integration using Spring AI and LLMs
 
 ---
 
-📫 Connect:
+# ⭐ More Projects Coming Soon
+
+This portfolio will continue to grow with more production-ready applications.
+
+---
+
+# 📫 Connect With Me
 - Email: tarunrao9878@gmail.com
